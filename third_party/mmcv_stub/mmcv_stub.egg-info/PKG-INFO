@@ -1,0 +1,4 @@
+Metadata-Version: 2.4
+Name: mmcv-stub
+Version: 0.0.0
+Summary: Minimal stand-in for mmcv so Metric3D's mono.utils.comm imports succeed without a CUDA-compiled mmcv build.

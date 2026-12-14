@@ -1,0 +1,11 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mmcv-stub"
+version = "0.0.0"
+description = "Minimal stand-in for mmcv so Metric3D's mono.utils.comm imports succeed without a CUDA-compiled mmcv build."
+
+[tool.setuptools]
+packages = ["mmcv", "mmcv.utils"]

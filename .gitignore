@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+results/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.npy
+*.dng
+*.DNG
+*.obj
